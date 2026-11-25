@@ -3,7 +3,7 @@
 경기 단위 득점을 XGBoost로 예측하고 몬테카를로 시뮬레이션 1,000회로 시리즈를 확장해 2024-25 플레이오프 브래킷을 예측한 프로젝트.
 **우승팀(OKC)·파이널 매치업·시리즈 스코어(4-3)까지 적중**
 
-교내 전공 팀 프로젝트 · 4인 팀
+교내 전공 팀 프로젝트 · 4인 팀 · 전처리 · 모델링 · 시뮬레이션 · 최종 발표 담당
 
 **프로젝트 상세 → [Notion 포트폴리오](https://zany-meeting-aba.notion.site/76083f9aaedb823eb2888171cf3402f2)**
 **발표 자료 → [Google Drive](https://drive.google.com/drive/folders/1PgM9VBqXpLkjN94LBYQhoM2fw5kekWwa)**
