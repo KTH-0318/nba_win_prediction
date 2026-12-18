@@ -5,7 +5,7 @@
 
 교내 전공 팀 프로젝트 · 4인 팀 · 전처리 · 모델링 · 시뮬레이션 · 최종 발표 담당
 
-**프로젝트 상세 → [Notion 포트폴리오](https://zany-meeting-aba.notion.site/76083f9aaedb823eb2888171cf3402f2)**
+**프로젝트 상세 → [Notion 포트폴리오](https://zany-meeting-aba.notion.site/2025-NBA-00783f9aaedb8306bf7c01b96d48b140)**
 **발표 자료 → [Google Drive](https://drive.google.com/drive/folders/1PgM9VBqXpLkjN94LBYQhoM2fw5kekWwa)**
 
 ## 핵심 포인트
